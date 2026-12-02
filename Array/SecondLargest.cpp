@@ -5,33 +5,30 @@ using namespace std;
 int main()
 {
 
-    int arr[] = {5, 5, 5, 5};
+    int arr[] = {2, 2, 2, 2, 2};
     int n = 5;
-
-    int largest = arr[0];
-    int secondlargest = INT_MIN;
+    int largest = INT_MIN;
+    int Secondlargest = INT_MIN;
 
     for (int i = 0; i < n; i++)
     {
-
         if (arr[i] > largest)
         {
-            secondlargest = largest;
+            Secondlargest = largest;
             largest = arr[i];
         }
-        else if (arr[i] > secondlargest && largest != arr[i])
+        else if (arr[i] > Secondlargest && largest != arr[i])
         {
-            secondlargest = arr[i];
+            Secondlargest = arr[i];
         }
     }
-
-    if (secondlargest != INT_MIN)
+    if (Secondlargest != INT_MIN)
     {
-        cout << " this is the secondlargest element in array : " << secondlargest << endl;
+        cout << "Second largest : " << Secondlargest << endl;
     }
     else
     {
-        cout << -1 << endl;
+        cout << "not found second largest : " << -1 << endl;
     }
     return 0;
 }

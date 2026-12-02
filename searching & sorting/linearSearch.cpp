@@ -7,16 +7,16 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {3, 4, 5, 11, 56};
-    int n = 5;
-    int tar = 66;
+    int arr[] = {3, 4, 5, 11, 56, 78, 101};
+    int n = 7;
+    int tar = 70;
     bool found = false;
 
     for (int i = 0; i < n; i++)
     {
         if (arr[i] == tar)
         {
-            cout << "element found at index" << i << endl;
+            cout << "element found at index = " << i << endl;
             found = true;
             break;
         }
@@ -24,10 +24,6 @@ int main()
     if (!found)
     {
         cout << "element not found " << endl;
-    }
-    else
-    {
-        cout << "element not found";
     }
     return 0;
 }

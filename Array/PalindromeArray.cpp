@@ -7,27 +7,25 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {22,11,22};
-    int n = 3;
-    int start = 0, end = n-1;
 
-    bool isPalindrome = true;
+    int num = 1231;
+    int original = num;
+    int rev = 0;
 
-    while(start < end){
-        if(arr[start] != arr[end]){
-            isPalindrome = false;
-            break;
 
-        }
-        start++;
-        end--;
+    while (num > 0)
+    {
 
+        int digit = num % 10;
+        num = num / 10;
+        rev = rev * 10 + digit;
     }
-    if(isPalindrome){
-        cout<<"array is palindrome"<<endl;
+    if (rev == original)
+    {
+        cout << "pallindrome" << endl;
     }
-    else{
-        cout<<"array is not palindrome"<<endl;
+    else
+    {
+        cout << "not pallindrome "<< endl;
     }
-    return 0;
 }
