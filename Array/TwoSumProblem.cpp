@@ -10,7 +10,7 @@ int main()
 
     int arr[] = {3, 5, 7, 8, 4};
     int n = 5;
-    int target = 8;
+    int target = 11;
 
     bool found = false;
 

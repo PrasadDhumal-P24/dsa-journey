@@ -9,24 +9,21 @@ int main()
 {
     int arr[] = {1, 2, 2, 3, 4, 4, 5};
     int n = 7;
-    int temp[7];
-    int j = 0;
+    int k = 1;
 
-    temp[j++] == arr[0];
-
-    for (int i = 0; i < n; i++)
+    for (int j = 0; j < n; j++)
     {
-        if (arr[i] != arr[i - 1])
+
+        if (arr[j] != arr[k - 1])
         {
-            temp[j++] = arr[i];
+            arr[k] = arr[j];
+            k++;
         }
     }
-
-    for (int i = 0; i < j; j++)
+    cout << "unique elements = " << k << endl;
+    for (int i = 0; i < k; i++)
     {
-        cout << temp[i] << " " << endl;
-        break;
+        cout << arr[i] << " ";
     }
-
     return 0;
 }
