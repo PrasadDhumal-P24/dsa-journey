@@ -8,26 +8,28 @@ int main()
     int n = 6;
     int k = 3;
 
-    int windowsum = 0;
+    int windowSum = 0;
 
     for (int i = 0; i < k; i++)
     {
-        windowsum += arr[i];
+
+        windowSum += arr[i];
     }
 
-    int maxsum = windowsum;
+    int maxSum = windowSum;
 
     for (int i = k; i < n; i++)
     {
 
-        windowsum = windowsum - arr[i - k] - arr[i];
+        windowSum = windowSum + arr[i] - arr[i - k];
 
-        if (windowsum > maxsum)
+        if (windowSum > maxSum)
         {
-            maxsum = windowsum;
+            maxSum = windowSum;
         }
     }
 
-    cout << "max subarray sum is : " << maxsum;
+    cout << " maxsum " << maxSum << endl;
+
     return 0;
 }
