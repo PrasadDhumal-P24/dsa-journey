@@ -8,28 +8,27 @@ using namespace std;
 int main()
 {
 
-    int arr[] = {4, 6, 8, 10, 22};
-    int n = 5;
-    int target = 11;
+    int arr[] = {2, 5, 8, 12, 16, 23, 38};
+    int n = 7;
     int start = 0, end = n - 1;
+    int target = 23;
     bool found = false;
 
-    while (start < end)
+    while (start <= end)
     {
 
         int mid = (start + end) / 2;
+
         if (arr[mid] == target)
         {
             found = true;
-            cout << "element found at index " << mid << endl;
+            cout << "element found at index : " << mid << endl;
             break;
         }
-
-        else if (target > arr[mid])
+        else if (arr[mid] < target)
         {
             start = mid + 1;
         }
-
         else
         {
             end = mid - 1;
@@ -37,8 +36,7 @@ int main()
     }
     if (!found)
     {
-        cout << "element not found " << endl;
+        cout << -1 << endl;
     }
-
     return 0;
 }
