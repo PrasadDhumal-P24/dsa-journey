@@ -4,33 +4,45 @@
 
 #include <iostream>
 using namespace std;
+
 int main()
 {
 
-    int arr[] = {2, 4, 4, 4, 6, 8};
-    int n = 6;
-    int target = 4;
-    int st = 0, end = n - 1;
+    int arr[] = {1, 2, 2, 2, 3};
+    int n = 5;
+    int start = 0, end = n - 1;
+    int target = 2;
+    bool found = false;
 
     int ans = -1;
 
-    while (st <= end)
+    while (start <= end)
     {
-        int mid = (st + end) / 2;
-        if (target == arr[mid])
+        int mid = (start + end) / 2;
+
+        if (arr[mid] == target)
         {
+
+            found = true;
             ans = mid;
             end = mid - 1;
         }
-        else if (target > arr[mid])
+        else if (arr[mid] < target)
         {
-            st = mid + 1;
+            start = mid + 1;
         }
         else
         {
             end = mid - 1;
         }
     }
-    cout << ans;
+    if (found)
+    {
+        cout << "target found " << ans << endl;
+    }
+    else
+    {
+        cout << -1;
+    }
     return 0;
 }

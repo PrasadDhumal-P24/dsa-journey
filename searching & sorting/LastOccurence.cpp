@@ -9,8 +9,9 @@ int main()
 
     int arr[] = {3, 5, 5, 5, 7, 9};
     int n = 6;
-    int target = 5;
+    int target = 15;
     int st = 0, end = n - 1;
+    bool found = false;
 
     int ans = -1;
 
@@ -21,6 +22,7 @@ int main()
         {
             ans = mid;
             st = mid + 1;
+            found = true;
         }
         else if (target > arr[mid])
         {
@@ -31,6 +33,13 @@ int main()
             end = mid - 1;
         }
     }
-    cout << ans;
+    if (found)
+    {
+        cout << "target found : " << ans << endl;
+    }
+    else
+    {
+        cout << -1;
+    }
     return 0;
 }
