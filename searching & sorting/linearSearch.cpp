@@ -7,23 +7,24 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {3, 4, 5, 11, 56, 78, 101};
-    int n = 7;
-    int tar = 70;
+
+    int arr[] = {15, 25, 35, 45, 55, 65};
+    int n = 6;
+    int target = 45;
     bool found = false;
 
     for (int i = 0; i < n; i++)
     {
-        if (arr[i] == tar)
+        if (arr[i] == target)
         {
-            cout << "element found at index = " << i << endl;
+            cout << "element found at index : " << i << endl;
             found = true;
             break;
         }
     }
     if (!found)
     {
-        cout << "element not found " << endl;
+        cout << -1 << endl;
     }
     return 0;
 }

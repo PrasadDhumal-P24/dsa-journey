@@ -3,30 +3,32 @@
 // date: day 12
 
 #include <iostream>
+#include <climits>
 using namespace std;
 
 int main()
 {
 
-    int arr[] = {3, 6, 8, 22, 45};
-    int n = 5;
-    int smallest = arr[0];
+    int arr[] = {25, 10, 45, 5, 60, 15, 30};
+    int n = 7;
     int largest = arr[0];
+    int smallest = arr[0];
 
     for (int i = 0; i < n; i++)
     {
-        if (arr[i] < smallest)
-        {
-            smallest = arr[i];
-        }
         if (arr[i] > largest)
         {
             largest = arr[i];
         }
+
+        if (arr[i] < smallest)
+        {
+            smallest = arr[i];
+        }
     }
 
-    cout << "smallest = " << smallest << endl;
-    cout << "largest = " << largest << endl;
+    cout << "largest :" << largest << endl;
+    cout << "smallest :" << smallest << endl;
 
     return 0;
 }
