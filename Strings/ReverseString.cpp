@@ -2,20 +2,28 @@
 // logic: swaping condition
 // date : day 2
 
+
+
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main()
 {
-    string s = "prasad";
-    int st = 0, end = s.length() - 1;
+    string word = "HELLO";
 
-    while (st < end)
+    int start = 0;
+    int end = word.length() - 1;
+
+    while (start < end)
     {
-        swap(s[st], s[end]);
-        st++;
+        swap(word[start], word[end]);
+
+        start++;
         end--;
     }
-    cout << s << endl;
+
+    cout << word;
+
     return 0;
 }

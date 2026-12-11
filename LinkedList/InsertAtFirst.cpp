@@ -10,24 +10,25 @@ class node
 public:
     int data;
     node *next;
+
+    node(int value)
+    {
+        data = value;
+        next = NULL;
+    }
 };
 int main()
 {
 
-    node *first = new node();
-    node *second = new node();
-    node *third = new node();
-
-    first->data = 10;
-    second->data = 20;
-    third->data = 30;
+    node *first = new node(10);
+    node *second = new node(20);
+    node *third = new node(30);
 
     first->next = second;
     second->next = third;
     third->next = NULL;
 
-    node *newNode = new node();
-    newNode->data = 5;
+    node *newNode = new node(5);
     newNode->next = first;
     first = newNode;
 
@@ -35,8 +36,7 @@ int main()
 
     while (temp != NULL)
     {
-
-        cout << temp->data << " " << endl;
+        cout << temp->data << " ";
         temp = temp->next;
     }
     return 0;

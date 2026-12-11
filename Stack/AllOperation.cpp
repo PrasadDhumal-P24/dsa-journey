@@ -80,21 +80,14 @@ void isEmpty()
 int main()
 {
 
-    push(10);
-    push(20);
-    push(30);
-    push(40);
-    push(50);
-
-    display();
-
+    push(5);
+    push(15);
+    push(25);
+    pop();
+    push(35);
     peek();
 
-    pop();
-
     display();
-
-    isEmpty();
 
     return 0;
 }

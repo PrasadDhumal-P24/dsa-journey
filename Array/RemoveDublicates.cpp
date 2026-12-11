@@ -7,23 +7,28 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {1, 2, 2, 3, 4, 4, 5};
-    int n = 7;
-    int k = 1;
 
-    for (int j = 0; j < n; j++)
+    int arr[] = {10, 20, 10, 30, 20, 40};
+    int n = 6;
+
+    for (int i = 0; i < n; i++)
     {
 
-        if (arr[j] != arr[k - 1])
+        bool isDuplicate = false;
+
+        for (int j = 0; j < i; j++)
         {
-            arr[k] = arr[j];
-            k++;
+            if (arr[i] == arr[j])
+            {
+                isDuplicate = true;
+                break;
+            }
+        }
+        if (!isDuplicate)
+        {
+            cout << arr[i] << " ";
         }
     }
-    cout << "unique elements = " << k << endl;
-    for (int i = 0; i < k; i++)
-    {
-        cout << arr[i] << " ";
-    }
+
     return 0;
 }

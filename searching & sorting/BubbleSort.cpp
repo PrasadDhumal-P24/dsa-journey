@@ -7,8 +7,9 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {2, 4, 1, 3, 5};
-    int n = 5;
+
+    int arr[] = {7, 4, 5, 6, 2, 1, 8};
+    int n = 7;
 
     for (int i = 0; i < n - 1; i++)
     {
@@ -20,6 +21,7 @@ int main()
             }
         }
     }
+    cout << "sorted array : ";
     for (int i = 0; i < n; i++)
     {
         cout << arr[i] << " ";

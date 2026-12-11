@@ -35,7 +35,7 @@ void display()
         cout << " queue elements" << endl;
         for (int i = front; i <= rear; i++)
         {
-            cout << queue[i];
+            cout << queue[i] << " ";
         }
         cout << endl;
     }
@@ -51,30 +51,15 @@ void dequeue()
     else
     {
         cout << " dequeue elements " << queue[front] << endl;
-        front++;
-    }
-}
-
-void frontoperation()
-{
-    if (front == -1 || front > rear)
-    {
-        cout << "queue is empty" << endl;
-    }
-    else
-    {
-        cout << "front element : " << queue[front] << endl;
-    }
-}
-void rearoperation()
-{
-    if (front == -1 || front > rear)
-    {
-        cout << "queue is empty" << endl;
-    }
-    else
-    {
-        cout << "rear element : " << queue[rear] << endl;
+        if (front == rear)
+        {
+            front = -1;
+            rear = -1;
+        }
+        else
+        {
+            front++;
+        }
     }
 }
 
@@ -88,10 +73,6 @@ int main()
 
     display();
 
-    frontoperation();
-
-    rearoperation();
-
     dequeue();
 
     display();
@@ -99,7 +80,29 @@ int main()
     return 0;
 }
 
+// void frontoperation()
+// {
+//     if (front == -1 || front > rear)
+//     {
+//         cout << "queue is empty" << endl;
+//     }
+//     else
+//     {
+//         cout << "front element : " << queue[front] << endl;
+//     }
+// }
+// void rearoperation()
+// {
+//     if (front == -1 || front > rear)
+//     {
+//         cout << "queue is empty" << endl;
+//     }
+//     else
+//     {
+//         cout << "rear element : " << queue[rear] << endl;
+//     }
+// }
 
+//     frontoperation();
 
-
-
+//     rearoperation();

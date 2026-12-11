@@ -5,7 +5,7 @@ using namespace std;
 int main()
 {
 
-    int arr[] = {6, 1, 6, 6, 1, 4};
+    int arr[] = {10, 20, 10, 30, 20, 10};
     int n = 6;
 
     unordered_map<int, int> freq;
@@ -18,8 +18,7 @@ int main()
 
     for (auto p : freq)
     {
-
-        cout << "frequency count of this element = " << p.first << " = " << p.second << endl;
+        cout << " frequency of this element in array : " << p.first << " = " << p.second<<endl;
     }
     return 0;
 }

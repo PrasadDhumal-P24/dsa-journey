@@ -1,19 +1,16 @@
-// problem: if you reverse string and is also as it is then pallindrome
-// logic: compare first character vs last character
-// date : day 2
-
 #include <iostream>
+#include <string>
 using namespace std;
 
-bool isPalindrome(string s)
+bool isPallindrome(string word)
 {
 
     int start = 0;
-    int end = s.length() - 1;
+    int end = word.length() - 1;
 
     while (start < end)
     {
-        if (s[start] != s[end])
+        if (word[start] != word[end])
         {
             return false;
         }
@@ -24,14 +21,15 @@ bool isPalindrome(string s)
 }
 int main()
 {
-    string s = "om";
-    if (isPalindrome(s))
+
+    string word = "MADAM";
+    if (isPallindrome(word))
     {
-        cout << "Pallindrome";
+        cout << "pallindrome" << endl;
     }
     else
     {
-        cout << "NOt Pallindrome";
+        cout << "not pallindrome" << endl;
     }
     return 0;
 }

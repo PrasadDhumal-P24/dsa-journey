@@ -18,6 +18,10 @@ int main()
             count++;
         }
     }
-    cout << count << endl;
+    cout<<s[0]<<endl;
+    cout<<s[3]<<endl;
+    cout<<s.length()-1<<endl;
+    cout<<s.length()<<endl;
+    cout << count <<" "<< endl;
     return 0;
 }
