@@ -9,15 +9,28 @@ int top = -1;
 
 void push(int value)
 {
+
     if (top == 4)
     {
-        cout << "stack is overflow" << endl;
+        cout << "stack is overflow ";
     }
     else
     {
         top++;
         stack[top] = value;
-        cout << value << " insert into stack. " << endl;
+        cout << value << " element is inserted  " << endl;
+    }
+}
+void pop()
+{
+    if (top == -1)
+    {
+        cout << "stack is underflow " << endl;
+    }
+    else
+    {
+        cout << "remove element : " << stack[top] << endl;
+        top--;
     }
 }
 
@@ -26,65 +39,44 @@ void display()
 
     if (top == -1)
     {
-        cout << "stack is empty " << endl;
+        cout << "stack is empty";
     }
     else
     {
-        cout << "stack elements : " << endl;
+        cout << "stack elements : ";
         for (int i = top; i >= 0; i--)
         {
-            cout << stack[i] << " " << endl;
+            cout << stack[i] << " ";
         }
+        cout << endl;
     }
 }
-
 void peek()
 {
-
     if (top == -1)
     {
-        cout << "yes stack is empty " << endl;
+        cout << "yes stack is empty ";
     }
     else
     {
-        cout << "top element of stack : " << stack[top] << endl;
+        cout << "top element : " << stack[top] << endl;
     }
 }
-
-void pop()
-{
-
-    if (top == -1)
-    {
-        cout << "stack is underflow " << endl;
-    }
-    else
-    {
-        cout << "pop element : " << stack[top] << endl;
-        top--;
-    }
-}
-
-void isEmpty()
-{
-    if (top == -1)
-    {
-        cout << "stack is empty " << endl;
-    }
-    else
-    {
-        cout << "No stack is not empty " << endl;
-    }
-}
-
 int main()
 {
+    push(10);
+    push(50);
+    push(30);
+    push(20);
+
+    pop();
+
+    display();
+
+    pop();
 
     push(5);
-    push(15);
-    push(25);
-    pop();
-    push(35);
+
     peek();
 
     display();
