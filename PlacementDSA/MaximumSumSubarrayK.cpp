@@ -3,33 +3,31 @@ using namespace std;
 
 int main()
 {
-
-    int arr[] = {2, 1, 5, 1, 3, 2};
+    int arr[] = {2, 4, 7, 8, 2, 4};
     int n = 6;
     int k = 3;
 
-    int windowSum = 0;
+    int windowsum = 0;
 
     for (int i = 0; i < k; i++)
     {
 
-        windowSum += arr[i];
+        windowsum += arr[i];
     }
 
-    int maxSum = windowSum;
+    int maxsum = windowsum;
 
     for (int i = k; i < n; i++)
     {
 
-        windowSum = windowSum + arr[i] - arr[i - k];
-
-        if (windowSum > maxSum)
+        windowsum = windowsum + arr[i] - arr[i - k];
+        if (windowsum > maxsum)
         {
-            maxSum = windowSum;
+            maxsum = windowsum;
         }
     }
 
-    cout << " maxsum " << maxSum << endl;
+    cout << "maximum contiouns sum : " << maxsum << endl;
 
     return 0;
 }
