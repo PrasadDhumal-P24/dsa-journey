@@ -15,7 +15,7 @@ int main()
 
     bool isFound = false;
 
-    while (start < end)
+    while (start <= end)
     {
         int mid = (start + end) / 2;
 
