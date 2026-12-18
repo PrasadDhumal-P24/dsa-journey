@@ -7,25 +7,26 @@ using namespace std;
 
 int main()
 {
-    int arr[] = {2, 4, 5, 3, 7};
-    int n = 5;
-    bool isSorted = false;
 
-    for (int i = 0; i < n; i++)
+    int arr[] = {1, 2, 3, 4, 5, 6};
+    int n = 6;
+
+    bool isSorted = true;
+
+    for (int i = 0; i < n - 1; i++)
     {
+
         if (arr[i] > arr[i + 1])
         {
-            isSorted = true;
+
+            cout << "array is not sorted";
+            isSorted = false;
             break;
         }
     }
     if (isSorted)
     {
         cout << "sorted array" << endl;
-    }
-    else
-    {
-        cout << "not sorted array" << endl;
     }
     return 0;
 }

@@ -7,21 +7,27 @@ using namespace std;
 
 int main()
 {
-    int prices[] = {2, 4, 3, 6, 1};
+
+    int arr[] = {2, 4, 1, 6, 3};
     int n = 5;
+
     int maxprofit = 0;
 
     for (int i = 0; i < n; i++)
     {
         for (int j = i + 1; j < n; j++)
         {
-            int profit = prices[j] - prices[i];
+
+            int profit = arr[j] - arr[i];
+
             if (profit > maxprofit)
             {
                 maxprofit = profit;
             }
         }
     }
-    cout << "maxprofit : " << maxprofit << endl;
+
+    cout << "Maxprofit is : " << maxprofit << endl;
+
     return 0;
 }
